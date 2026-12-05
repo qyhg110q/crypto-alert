@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "tz": "Asia/Shanghai",
   "mode": "24h",
   "symbols": {
     "BTCUSDT": {
-      "nextThresholdPct": 20
+      "nextThresholdPct": 12
     },
     "ETHUSDT": {
-      "nextThresholdPct": 16
+      "nextThresholdPct": 14
     },
     "BNBUSDT": {
-      "nextThresholdPct": 20
+      "nextThresholdPct": 12
     }
   }
 }
