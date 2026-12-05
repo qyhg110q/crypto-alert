@@ -4,13 +4,13 @@
   "mode": "24h",
   "symbols": {
     "BTCUSDT": {
-      "nextThresholdPct": 6
+      "nextThresholdPct": 20
     },
     "ETHUSDT": {
-      "nextThresholdPct": 6
+      "nextThresholdPct": 16
     },
     "BNBUSDT": {
-      "nextThresholdPct": 6
+      "nextThresholdPct": 20
     }
   }
 }
